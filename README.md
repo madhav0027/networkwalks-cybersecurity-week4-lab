@@ -241,11 +241,9 @@ The most significant finding was the SQL injection authentication bypass in the 
 
 ---
 
-
-(1.png)
-(2.png)
-(3.png)
-(4.png)
+![SQL Syntax Error Response](1.png)
+![Authentication Bypass HTTP 302 Redirect](2.png)
+![Authenticated Patient Portal Access](3.png)
 
 ## 10. References
 
