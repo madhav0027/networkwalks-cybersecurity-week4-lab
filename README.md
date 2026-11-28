@@ -245,6 +245,16 @@ The most significant finding was the SQL injection authentication bypass in the 
 ![Authentication Bypass HTTP 302 Redirect](2.png)
 ![Authenticated Patient Portal Access](3.png)
 
+![SQL Syntax Error Response](4.png)
+![Authentication Bypass HTTP 302 Redirect](5.png)
+![Authenticated Patient Portal Access](6.png)
+
+![SQL Syntax Error Response](7.png)
+![Authentication Bypass HTTP 302 Redirect](8.png)
+![Authenticated Patient Portal Access](9.png)
+
+![Authenticated Patient Portal Access](10.png)
+
 ## 10. References
 
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
